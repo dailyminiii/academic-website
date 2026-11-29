@@ -9,10 +9,16 @@ datasets:
       - title: "A Transformer-Based Multimodal Fusion Framework for Ordinal Motor Skill-Level Assessment with Biomechanical Association Analysis"
         year: 2026
         venue: Frontiers in Psychology
-        status: Accepted 25 October 2026; final formatted version forthcoming
+        status: Published 25 November 2026
         paper_url: https://doi.org/10.3389/fpsyg.2026.1895821
-        evidence_url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1895821/abstract
+        evidence_url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1895821/full
         use: Evaluates BioSkillFormer on MultiSenseBadminton under a subject-independent protocol for ordinal skill-level assessment using multimodal sensor data.
+      - title: "X-AQA: Unifying Action Quality Assessment with Multimodal Large Language Models and Multi-Domain Learning"
+        year: 2026
+        venue: arXiv preprint
+        paper_url: https://arxiv.org/abs/2611.28548
+        evidence_url: https://arxiv.org/pdf/2611.28548#page=15
+        use: Uses front-view badminton videos, skill labels, and coach feedback for multi-domain model training and held-out skill assessment.
       - title: "SkillSight: Efficient First-Person Skill Assessment with Gaze"
         year: 2026
         venue: CVPR
