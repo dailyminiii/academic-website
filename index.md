@@ -123,5 +123,4 @@ redirect_from:
       </div>
     {% endfor %}
   </div>
-  <p class="manual-update"><strong>Last updated:</strong> {{ site.last_updated }}</p>
 </section>
