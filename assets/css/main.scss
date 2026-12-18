@@ -781,3 +781,9 @@ input:focus-visible,
   width: 100%;
   aspect-ratio: 2048 / 571;
 }
+
+@media (min-width: 900px) {
+  .publication-entry--wide-image .publication-thumb {
+    max-width: min(82%, 42rem);
+  }
+}
