@@ -25,6 +25,19 @@ redirect_from:
   </div>
 </section>
 
+<section id="news" class="research-section research-news" aria-labelledby="news-title">
+  <h2 id="news-title">News</h2>
+  {% assign news_entries = site.data.news | sort: "date" | reverse %}
+  <ul class="research-news__list">
+    {% for entry in news_entries %}
+    <li>
+      <time datetime="{{ entry.date }}">{{ entry.date | date: "%b %-d, %Y" }}</time>
+      <span>{% if entry.url %}<a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>{% else %}{{ entry.title | escape }}{% endif %}{% if entry.detail %}<span class="research-news__detail"> · {{ entry.detail | escape }}</span>{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
 <section id="selected-research" class="research-section" aria-labelledby="selected-research-title">
   <div class="section-heading">
     <h2 id="selected-research-title">Selected Publications</h2>
