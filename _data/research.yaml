@@ -19,7 +19,6 @@ projects:
     system-name: Adjusting the Next Set
     gif: assets/img/adjusting-next-set-teaser.png
     image_alt: "Three panels show a player completing a heart-rate-monitored badminton drill, reporting effort and asking for more challenge, then practicing with a wider feed range and shorter time between shots."
-    image_layout: wide
     conference: CHI 2027
     status: accepted
     year: 2027
