@@ -86,16 +86,17 @@ redirect_from:
 <section id="academic-service" class="research-section research-section--secondary" aria-labelledby="academic-service-title">
   <div class="section-heading section-heading--compact"><h2 id="academic-service-title">Academic Service</h2></div>
   <h3>Reviewer</h3>
+  <p><small>Counts show verified reviews only. Each manuscript is counted once, including when it was reviewed again after revision.</small></p>
   <h4 id="service-conferences-title">Conferences and Workshops</h4>
   <ul id="service-conferences" aria-labelledby="service-conferences-title">
     {% for item in site.data.service.reviewer.conferences_workshops %}
-      <li>{{ item.venue }} {{ item.year }}{% if item.track %} — {{ item.track }}{% endif %}</li>
+      <li>{{ item.venue }} {{ item.year }}{% if item.track %} — {{ item.track }}{% endif %}{% if item.review_count %} &middot; {{ item.review_count }} verified review{% if item.review_count != 1 %}s{% endif %}{% endif %}</li>
     {% endfor %}
   </ul>
   <h4 id="service-journals-title">Journals</h4>
   <ul id="service-journals" aria-labelledby="service-journals-title">
     {% for item in site.data.service.reviewer.journals %}
-      <li>{{ item.venue }} ({{ item.years }})</li>
+      <li>{{ item.venue }} ({{ item.years }}){% if item.review_count %} &middot; {{ item.review_count }} verified review{% if item.review_count != 1 %}s{% endif %}{% endif %}</li>
     {% endfor %}
   </ul>
   <h3 id="service-organizing-title">Organizing Committee</h3>
