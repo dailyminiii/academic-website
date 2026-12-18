@@ -42,24 +42,13 @@ redirect_from:
   <div class="section-heading">
     <h2 id="selected-research-title">Selected Publications</h2>
   </div>
-  {% assign selected = site.data.research.projects | where: "selected", true %}
-  {% assign groups = "featured,recent,more" | split: "," %}
-  {% for group in groups %}
-    {% assign papers = selected | where: "homepage_group", group %}
-    {% if papers.size > 0 %}
-      {% assign brief = true %}
-      {% if group == "featured" %}{% assign brief = false %}{% endif %}
-      {% unless group == "recent" %}{% assign papers = papers | sort: "homepage_order" %}{% endunless %}
-      {% if group == "recent" %}<h3>Recent publication</h3>{% endif %}
-      {% if group == "more" %}<h3>More selected work</h3>{% endif %}
-      <div class="publication-list publication-list--home">
-        {% for project in papers %}
-          {% include publication-card.html project=project show_abstract=true show_dataset_reuse=true home_compact=true compact=brief %}
-        {% endfor %}
-      </div>
-    {% endif %}
-  {% endfor %}
-  <a class="btn btn--primary section-action" href="{{ '/publications/' | relative_url }}#selected-publications">View all selected publications →</a>
+  {% assign papers = site.data.research.projects | where: "selected", true | where: "homepage_group", "featured" | sort: "homepage_order" | slice: 0, 3 %}
+  <div class="publication-list publication-list--home">
+    {% for project in papers %}
+      {% include publication-card.html project=project show_abstract=true show_dataset_reuse=true home_compact=true %}
+    {% endfor %}
+  </div>
+  <a class="btn btn--primary section-action" href="{{ '/publications/' | relative_url }}">View all publications &#8594;</a>
 </section>
 
 <section id="awards" class="research-section research-section--secondary" aria-labelledby="awards-title">
