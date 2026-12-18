@@ -734,3 +734,12 @@ input:focus-visible,
   .research-areas { padding-block: 1.25rem; }
   .research-focus-grid { grid-template-columns: 1fr; gap: 1.25rem; }
 }
+
+.publication-entry--with-image.publication-entry--wide-image {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.publication-entry--wide-image .publication-thumb {
+  width: 100%;
+  aspect-ratio: 2048 / 571;
+}

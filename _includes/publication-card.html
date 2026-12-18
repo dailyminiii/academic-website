@@ -23,7 +23,7 @@
   {% assign home_project_url = project.project_url | relative_url %}
 {% endif %}
 {% if status_value == "published" or status_value == "accepted" or status_value == "under-review" %}
-<article class="publication-entry{% if project.gif and include.compact != true %} publication-entry--with-image{% endif %}{% if include.compact %} publication-entry--compact{% endif %}"
+<article class="publication-entry{% if project.gif and include.compact != true %} publication-entry--with-image{% if project.image_layout == "wide" %} publication-entry--wide-image{% endif %}{% endif %}{% if include.compact %} publication-entry--compact{% endif %}"
   data-publication
   data-role="{{ project.my_role | default: 'unspecified' }}"
   data-themes="{{ project.research_themes | join: ' ' }}"
@@ -31,7 +31,8 @@
   {% if project.gif and include.compact != true %}
     <div class="publication-thumb">
       {% if home_project_url %}<a class="project-thumb-link" href="{{ home_project_url }}" tabindex="-1" aria-hidden="true">{% endif %}
-      <img src="{{ project.gif | relative_url }}" alt="Visual summary for {{ project.title | escape }}" loading="lazy">
+      {% capture default_image_alt %}Visual summary for {{ project.title }}{% endcapture %}
+      <img src="{{ project.gif | relative_url }}" alt="{{ project.image_alt | default: default_image_alt | escape }}" loading="lazy"{% if project.image_layout == "wide" %} width="2048" height="571"{% endif %}>
       {% if home_project_url %}</a>{% endif %}
     </div>
   {% endif %}

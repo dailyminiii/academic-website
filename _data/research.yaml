@@ -14,6 +14,26 @@ categories:
 
 projects:
 
+  - title: "Adjusting the Next Set: Comparing Four Drill-Adjustment Configurations in Self-Directed Badminton Practice"
+    id: adjusting-the-next-set
+    system-name: Adjusting the Next Set
+    gif: assets/img/adjusting-next-set-teaser.png
+    image_alt: "Three panels show a player completing a heart-rate-monitored badminton drill, reporting effort and asking for more challenge, then practicing with a wider feed range and shorter time between shots."
+    image_layout: wide
+    conference: CHI 2027
+    status: accepted
+    year: 2027
+    accepted_date: "2026-12-18"
+    abstract_short: "We compare four ways to adjust the lateral feed range and delivery pace of the next set in self-directed badminton practice."
+    my_role: first
+    selected: true
+    homepage_group: featured
+    homepage_order: 0
+    research_themes: [physical-skill-learning, adaptive-embodied-ai]
+    authors: <u>Minwoo Seong</u>, Hyunjin Choi, Kangbeen Ko, Seongjun Kang, Semoo Shin, Joseph DelPreto, Daniela Rus, SeungJun Kim
+    tag: SportsHCI
+    category: SportsHCI
+
   - title: "MultiSenseGolf: A Multimodal Sensor-Based Dataset for Golf Swing Motion and Shot Performance Analysis"
     id: multisensegolf
     system-name: MultiSenseGolf
