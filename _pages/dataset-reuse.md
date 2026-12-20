@@ -7,8 +7,6 @@ author_profile: true
 
 This curated list links to research that reports using data from MultiSenseBadminton, Engagnition, or TimelyTale. It is not a citation count or an exhaustive list of citing papers. Work I co-authored is listed separately from other publications.
 
-Last reviewed: {{ site.data.dataset_reuse.reviewed_on }}.
-
 {% for dataset in site.data.dataset_reuse.datasets %}
   {% assign source = site.data.research.projects | where: "id", dataset.publication_id | first %}
   <section id="{{ dataset.publication_id }}" class="dataset-reuse-group" aria-labelledby="{{ dataset.publication_id }}-title">
