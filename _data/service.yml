@@ -15,8 +15,10 @@ reviewer:
     - venue: ACM CHI
       year: 2025
       track: Late Breaking Work
+      review_count: 1
     - venue: UbiComp/ISWC I4U Workshop
       year: 2024
+      review_count: 2
   journals:
     - venue: Computer Methods in Biomechanics and Biomedical Engineering
       years: "2026"
