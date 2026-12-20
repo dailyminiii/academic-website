@@ -52,7 +52,7 @@ redirect_from:
 </section>
 
 <section id="awards" class="research-section research-section--secondary" aria-labelledby="awards-title">
-  <div class="section-heading section-heading--compact"><h2 id="awards-title">Honors, Awards, and Scholarships</h2></div>
+  <div class="section-heading section-heading--compact"><h2 id="awards-title"><span aria-hidden="true">&#127942;</span> Honors, Awards, and Scholarships</h2></div>
   <ul>
     <li>2026 — <strong>NRF President’s Award for Outstanding Poster Presentation</strong>, 2026 International GHUB Symposium</li>
     <li>2026 — <strong>Special Recognitions for Outstanding Reviews</strong>, CHI 2027 Papers (3 recognitions)</li>
