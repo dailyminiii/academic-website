@@ -37,7 +37,7 @@ projects:
     id: multisensegolf
     system-name: MultiSenseGolf
     gif: assets/img/MultiSenseGolf_setup_and_data.png
-    conference: Scientific Data (published online 14 November 2026; article in press)
+    conference: Scientific Data
     status: published
     year: 2026
     accepted_date: "2026-10-22"
