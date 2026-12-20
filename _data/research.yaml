@@ -19,7 +19,7 @@ projects:
     system-name: Adjusting the Next Set
     gif: assets/img/adjusting-next-set-teaser.png
     image_alt: "Three panels show a player completing a heart-rate-monitored badminton drill, reporting effort and asking for more challenge, then practicing with a wider feed range and shorter time between shots."
-    conference: CHI 2027
+    conference: ACM CHI
     status: accepted
     year: 2027
     accepted_date: "2026-12-18"
@@ -59,7 +59,7 @@ projects:
     id: interactisense-journal
     system-name: InteractiSense
     gif: assets/img/InteractiSense_journal.png
-    conference: JMIR Serious Games 14, e86264
+    conference: JMIR Serious Games
     conference-web: https://games.jmir.org/2026/1/e86264/
     status: published
     year: 2026
@@ -75,7 +75,7 @@ projects:
   - title: "Demonstrating InteractiSense: An Interactive Tool for Supporting Social Engagement for Children with ASD"
     system-name:
     gif: assets/img/InteractiSense.png
-    conference: Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems
+    conference: ACM CHI Demo
     conference-web:
     status: published
     year: 2026
@@ -152,7 +152,7 @@ projects:
   - title: "You’re the One Whom I’m Talking To: The Role of Contextual External Human-Machine Interfaces in Multi-Road User Conflict Scenarios"
     system-name: 
     gif: assets/img/MultiUser.gif
-    conference: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)
+    conference: ACM IMWUT
     conference-web: 
     status: published
     year: 2025
@@ -171,7 +171,7 @@ projects:
   - title: "Adaptive Walker: User Intention and Environmentally Aware Intelligent Walker with High-Resolution Tactile and IMU Sensor"
     system-name: 
     gif: assets/img/AdaptiveWalker.png
-    conference: IEEE International Conference on Robotics and Automation (ICRA)
+    conference: IEEE ICRA
     conference-web: 
     status: published
     year: 2025
@@ -192,7 +192,7 @@ projects:
   - title: "LEGOLAS: Learning & Enhancing Golf Skills through LLM-Augmented System"
     system-name: 
     gif: assets/img/LEGOLAS.gif
-    conference: CHI Late-Breaking Work
+    conference: ACM CHI Late-Breaking Work
     conference-web: 
     status: published
     year: 2025
@@ -315,7 +315,7 @@ projects:
     id: timelytale
     system-name: 
     gif: assets/img/TimelyTale.png
-    conference: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)
+    conference: ACM IMWUT
     conference-web: 
     status: published
     year: 2024
@@ -401,7 +401,7 @@ projects:
   - title: "ErgoPulse: Electrifying Your Lower Body With Biomechanical Simulation-Based Electrical Muscle Stimulation Haptic System in Virtual Reality"
     system-name: 
     gif: assets/img/ErgoPulse.gif
-    conference: Proceedings of the CHI Conference on Human Factors in Computing Systems
+    conference: ACM CHI
     conference-web: 
     status: published
     year: 2024
@@ -424,7 +424,7 @@ projects:
     id: engagnition
     system-name: 
     gif: assets/img/Engagnition.png
-    conference: Scientific Data 11, 299
+    conference: Scientific Data
     conference-web: 
     status: published
     year: 2024
@@ -450,7 +450,7 @@ projects:
     data_url: https://doi.org/10.6084/m9.figshare.c.6725706.v1
     system-name: 
     gif: assets/img/MultiSenseBadminton.png
-    conference: Scientific Data 11, 343
+    conference: Scientific Data
     conference-web: 
     status: published
     year: 2024
@@ -497,7 +497,7 @@ projects:
   - title: "Assessing the Impact of AR HUDs and Risk Level on User Experience in Self-Driving Cars: Results from a Realistic Driving Simulation"
     system-name: 
     gif: assets/img/AS.png
-    conference: Applied Sciences 13(8), 4952
+    conference: Applied Sciences
     conference-web: 
     status: published
     year: 2023
@@ -516,7 +516,7 @@ projects:
   - title: Virtual Reality Interface Design to Improve Grasping Experience in Block Stacking Activities in Virtual Environments
     system-name: 
     gif: assets/img/VR Interface.png
-    conference: Proceedings of the Korean Information Science Society Conference (KCC)
+    conference: KCC
     conference-web: 
     status: published
     year: 2022
@@ -536,7 +536,7 @@ projects:
   - title: Deep Learning-Based Engagement Classification by Behavioral and Physiological Data of Children with Developmental Disability
     system-name: 
     gif: assets/img/ASD.png
-    conference: Proceedings of HCI Korea
+    conference: HCI Korea
     conference-web:
     status: published
     year: 2022
@@ -555,7 +555,7 @@ projects:
   - title: Surveys of User’s Perception Towards Foot Gesture and Exploration of Applicability
     system-name: 
     gif: assets/img/Foot Gesture.png
-    conference: Proceedings of HCI Korea
+    conference: HCI Korea
     conference-web: 
     status: published
     year: 2022
@@ -574,7 +574,7 @@ projects:
   - title: Sensor-based Interactive Contents for People with Developmental Disabilities and Exploration of Applicability
     system-name: 
     gif: assets/img/Interactive Design.png
-    conference: Proceedings of HCI Korea
+    conference: HCI Korea
     conference-web: 
     status: published
     year: 2021

@@ -55,7 +55,7 @@
     {% unless include.home_compact %}<p class="publication-authors">{{ project.authors }}</p>{% endunless %}
     {% unless include.compact %}
       <p class="publication-venue">{{ project.conference }}</p>
-      {% if project.award %}<p class="publication-award">Award: {{ project.award }}</p>{% endif %}
+      {% if project.award %}<p class="publication-award"><span aria-hidden="true">&#127942;</span> Award: {{ project.award }}</p>{% endif %}
     {% endunless %}
     {% if include.show_abstract and project.abstract_short %}<p class="publication-summary">{{ project.abstract_short }}</p>{% endif %}
     <div class="publication-actions" aria-label="Resources for {{ project.title | escape }}">
